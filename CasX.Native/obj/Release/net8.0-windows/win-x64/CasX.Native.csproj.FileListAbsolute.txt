@@ -1,0 +1,9 @@
+C:\Users\xixia\Downloads\net8.0-windows\SRC\CasX.Native\obj\Release\net8.0-windows\win-x64\CasX.Native.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xixia\Downloads\net8.0-windows\SRC\CasX.Native\obj\Release\net8.0-windows\win-x64\CasX.Native.AssemblyInfoInputs.cache
+C:\Users\xixia\Downloads\net8.0-windows\SRC\CasX.Native\obj\Release\net8.0-windows\win-x64\CasX.Native.AssemblyInfo.cs
+C:\Users\xixia\Downloads\net8.0-windows\SRC\CasX.Native\obj\Release\net8.0-windows\win-x64\CasX.Native.csproj.CoreCompileInputs.cache
+C:\Users\xixia\Downloads\net8.0-windows\SRC\CasX.Native\bin\Release\net8.0-windows\win-x64\CasX.Native.deps.json
+C:\Users\xixia\Downloads\net8.0-windows\SRC\CasX.Native\bin\Release\net8.0-windows\win-x64\CasX.Native.dll
+C:\Users\xixia\Downloads\net8.0-windows\SRC\CasX.Native\obj\Release\net8.0-windows\win-x64\CasX.Native.dll
+C:\Users\xixia\Downloads\net8.0-windows\SRC\CasX.Native\obj\Release\net8.0-windows\win-x64\refint\CasX.Native.dll
+C:\Users\xixia\Downloads\net8.0-windows\SRC\CasX.Native\obj\Release\net8.0-windows\win-x64\ref\CasX.Native.dll

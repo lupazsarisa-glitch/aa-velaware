@@ -1,0 +1,35 @@
+﻿"obj\Release\net8.0-windows\win-x64\native\CasX.Native.obj"
+/OUT:"bin\Release\net8.0-windows\win-x64\native\CasX.Native.dll"
+/DEF:"obj\Release\net8.0-windows\win-x64\native\CasX.Native.def"
+/LIBPATH:"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64"
+/LIBPATH:"C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64"
+/LIBPATH:"C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64"
+/DLL
+"C:\Users\xixia\.nuget\packages\runtime.win-x64.microsoft.dotnet.ilcompiler\8.0.34\sdk\bootstrapperdll.obj"
+"C:\Users\xixia\.nuget\packages\runtime.win-x64.microsoft.dotnet.ilcompiler\8.0.34\sdk\Runtime.WorkstationGC.lib"
+"C:\Users\xixia\.nuget\packages\runtime.win-x64.microsoft.dotnet.ilcompiler\8.0.34\sdk\eventpipe-disabled.lib"
+"C:\Users\xixia\.nuget\packages\runtime.win-x64.microsoft.dotnet.ilcompiler\8.0.34\sdk\Runtime.VxsortEnabled.lib"
+"C:\Users\xixia\.nuget\packages\runtime.win-x64.microsoft.dotnet.ilcompiler\8.0.34\sdk\System.Globalization.Native.Aot.lib"
+"C:\Users\xixia\.nuget\packages\runtime.win-x64.microsoft.dotnet.ilcompiler\8.0.34\sdk\System.IO.Compression.Native.Aot.lib"
+"advapi32.lib"
+"bcrypt.lib"
+"crypt32.lib"
+"iphlpapi.lib"
+"kernel32.lib"
+"mswsock.lib"
+"ncrypt.lib"
+"normaliz.lib"
+"ntdll.lib"
+"ole32.lib"
+"oleaut32.lib"
+"secur32.lib"
+"user32.lib"
+"version.lib"
+"ws2_32.lib"
+/NOLOGO /MANIFEST:NO
+/INCREMENTAL:NO
+/NATVIS:"C:\Users\xixia\.nuget\packages\microsoft.dotnet.ilcompiler\8.0.34\build\NativeAOT.natvis"
+/NODEFAULTLIB:libucrt.lib
+/DEFAULTLIB:ucrt.lib
+/OPT:REF
+/OPT:ICF
